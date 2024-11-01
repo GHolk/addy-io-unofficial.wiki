@@ -1,4 +1,4 @@
-This is an unofficial-wiki to document the usability of addy.io in common website.
+This is an unofficial-wiki to document the usability of addy.io in common websites.
 
 ## Why
 When [Addy.io][] (previous Anonaddy) users register on a website,
@@ -55,3 +55,7 @@ One service per line, in the ascending alphabate order.
 
 ## Report Anonymouse
 TBC
+
+## Discuss
+If you have any question, [open an issue](https://github.com/GHolk/addy-io-unofficial/issues/new/choose)
+or create an anonymouse report (if you want to stay anonymouse).
