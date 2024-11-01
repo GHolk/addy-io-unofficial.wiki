@@ -19,6 +19,7 @@ A website (or service) in the list is in one of the following status:
 - **silent-fail** : No error reported while register, but the mail never arrive.
 - **blocked** : The website show error message while register with addy.io's mail address.
 - **prepare** : May work with some prepare or in some situation. please add more information after tags and period, or add it in another wiki page.
+- **limited** : Does not work with all addy.io's built-in alias domain (anonaddy.me, anonaddy.com, ...) (Does this ever happen?)
 - **broken** : This term mean **silent-fail** or **blocked**. Use this only if you forgot the detail.
 
 A website can have <!-- an arbitratry kind of --> the following tags:
