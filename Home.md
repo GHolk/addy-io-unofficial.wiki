@@ -1,5 +1,7 @@
 This is an unofficial-wiki to document the usability of addy.io in common websites.
 
+[Take me to the list!](#List)
+
 ## Why
 When [Addy.io][] (previous Anonaddy) users register on a website,
 they may be furstrated that they can't tell
