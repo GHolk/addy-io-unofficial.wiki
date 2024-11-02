@@ -51,7 +51,7 @@ One service per line, in the ascending alphabet order.
 
 - [Adobe Creative Cloud](https://auth.services.adobe.com/en_GB/index.html#/signup:~:text=1%20of%202-,Create%20an%20account,-Or): **prepare**. Works in the website, but not work with app. [ref](https://www.reddit.com/r/AnonAddy/comments/lpi635/services_known_to_block_anonaddy_default_domains/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button#:~:text=Adobe%20Cloud%20(logging%20into%20their%20website%20works%20fine%2C%20but%20not%20into%20any%20of%20their%20smartphone%20apps))
 - [character.ai](https://character.ai/): **broken**.
-- [Discord](https://discord.com/register): **broken** **allow-plus** **allow-dot**.
+- [Discord](https://discord.com/register): **blocked** **allow-plus** **allow-dot**. Register page say "Please input a valid mail address".
 
 - [Facebook](https://www.facebook.com/r.php?locale=en_GB): **prepare** **allow-plus**. Chaning the e-mail to an Addy one after registration works:
 
