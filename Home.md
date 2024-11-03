@@ -50,9 +50,14 @@ One service per line, in the ascending alphabet order.
 6. If you use the **prepare** status, please add more information after the period, or link to the page containing more information.
 
 ## List
+- 9gag: **broken**.
 
 - [Adobe Creative Cloud](https://auth.services.adobe.com/en_GB/index.html#/signup:~:text=1%20of%202-,Create%20an%20account,-Or): **prepare**. Works in the website, but not work with app. [ref](https://www.reddit.com/r/AnonAddy/comments/lpi635/services_known_to_block_anonaddy_default_domains/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button#:~:text=Adobe%20Cloud%20(logging%20into%20their%20website%20works%20fine%2C%20but%20not%20into%20any%20of%20their%20smartphone%20apps))
+
+- Apple: **broken**.
+
 - [character.ai](https://character.ai/): **broken**.
+
 - [Discord](https://discord.com/register): **blocked** **allow-plus** **allow-dot**. Register page say "Please input a valid mail address".
 
 - [Facebook](https://www.facebook.com/r.php?locale=en_GB): **prepare** **allow-plus**. Chaning the e-mail to an Addy one after registration works:
@@ -60,7 +65,11 @@ One service per line, in the ascending alphabet order.
    1. Change the email to receive ad to an AnonAddy mail.
    2. Then, we can receive the ad verification mail.
    3. Finally, change the contact mail to AnonAddy, and we can receive the verification mail. [ref](https://www.reddit.com/r/AnonAddy/comments/lpi635/comment/iu8nyaq/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button#:~:text=Ok%2C%20I%20got%20facebook%20accept%20anonaddy.%20First%2C%20I%20change%20the%20email%20to%20receive%20ad%20to%20an%20anonaddy%20mail.%20Then%2C%20I%20receive%20the%20ad%20verification%20mail.%20Finally%2C%20change%20the%20contact%20mail%20to%20anonaddy%2C%20and%20I%20can%20receive%20the%20verification%20mail.)
+
+- [mastodon.social](https://mastodon.social): **broken**. The official instance mastodon.social does not allow register with addy.io address. The other instances may have different policy.
 	 
 - [OpenAI.com](https://platform.openai.com/signup): **broken**.
+
 - [Pinterest](https://pinterest.com/): **broken**.
+
 - [Spotify](https://www.spotify.com/uk/signup): **broken**.
