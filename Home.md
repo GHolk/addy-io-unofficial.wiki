@@ -60,7 +60,7 @@ One service per line, in the ascending alphabet order.
 
 - [Discord](https://discord.com/register): **blocked** **allow-plus** **allow-dot**. Register page say "Please input a valid mail address".
 
-- [Facebook](https://www.facebook.com/r.php?locale=en_GB): **prepare** **allow-plus**. Chaning the e-mail to an Addy one after registration works:
+- [Facebook](https://www.facebook.com/r.php?locale=en_GB): **prepare** **allow-plus**. Changing the e-mail to an Addy one after registration works:
 
    1. Change the email to receive ad to an AnonAddy mail.
    2. Then, we can receive the ad verification mail.
