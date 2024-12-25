@@ -72,6 +72,4 @@ One service per line, in the ascending alphabet order.
 
 - [Pinterest](https://pinterest.com/): **broken**.
 
-- [Spotify](https://www.spotify.com/uk/signup): **broken**.
-
 - [Vinted](https://www.vinted.co.uk/): **blocked**.
