@@ -76,4 +76,6 @@ One service per line, in the ascending alphabet order.
 
 - [Spotify](https://www.spotify.com/uk/signup): **work**.
 
+- [Steam](https://steampowered.com): **blocked**.
+
 - [Vinted](https://www.vinted.co.uk/): **blocked**.
