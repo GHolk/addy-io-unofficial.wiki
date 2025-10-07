@@ -66,6 +66,8 @@ One service per line, in the ascending alphabet order.
    2. Then, we can receive the ad verification mail.
    3. Finally, change the contact mail to AnonAddy, and we can receive the verification mail. [ref](https://www.reddit.com/r/AnonAddy/comments/lpi635/comment/iu8nyaq/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button#:~:text=Ok%2C%20I%20got%20facebook%20accept%20anonaddy.%20First%2C%20I%20change%20the%20email%20to%20receive%20ad%20to%20an%20anonaddy%20mail.%20Then%2C%20I%20receive%20the%20ad%20verification%20mail.%20Finally%2C%20change%20the%20contact%20mail%20to%20anonaddy%2C%20and%20I%20can%20receive%20the%20verification%20mail.)
 
+- [instacart](https://instacart.com/): **blocked**
+
 - [mastodon.social](https://mastodon.social): **broken**. The official instance mastodon.social does not allow register with addy.io address. The other instances may have different policy.
 
 - notion.so: **blocked**. The website reports "We could not reach the email address you provided. Please try again with a different email." (this is from anonymous report, I'm not sure whether all the notion block addy.io or just notion.so.)
