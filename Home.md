@@ -78,6 +78,6 @@ One service per line, in the ascending alphabet order.
 
 - [Spotify](https://www.spotify.com/uk/signup): **work**.
 
-- [Steam](https://steampowered.com): **blocked**.
+- [Steam](https://steampowered.com): **prepare**. One can contacting the support and asking them to change it (in [issue 6](https://github.com/GHolk/addy-io-unofficial/issues/6))
 
 - [Vinted](https://www.vinted.co.uk/): **blocked**.
